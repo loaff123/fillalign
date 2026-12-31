@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>FillAlign · Loudspeaker delays</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="icon" href="data:," />
+  </head>
+  <body>
+    <header>
+      <div class="wrap flex">
+        <div class="brand">
+          <svg
+            width="32"
+            height="32"
+            aria-hidden="true"
+            viewBox="0 0 32 32"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="3.4"
+            stroke-linecap="round"
+          >
+            <path d="M3 14v4m6-10v16M15 3v26m6-19v12m6-8v4" /></svg
+          >FillAlign
+        </div>
+        <span id="local"></span><button id="lang"></button>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="flex intro">
+        <div>
+          <p class="eyebrow" id="kicker"></p>
+          <h1 id="title"></h1>
+        </div>
+        <div class="actions">
+          <button id="open"></button><input id="file" type="file" accept=".json" hidden /><button
+            id="save"
+          ></button
+          ><button id="download" class="dark"></button>
+        </div>
+      </div>
+      <div class="flex cases">
+        <div class="actions">
+          <button id="hall"></button><button id="balcony"></button><button id="edit"></button>
+        </div>
+        <span id="origin"></span>
+      </div>
+      <p id="alert" role="alert"></p>
+      <section id="editor" hidden aria-labelledby="editTitle">
+        <div class="flex">
+          <h2 id="editTitle"></h2>
+          <button id="cancel"></button>
+        </div>
+        <p id="explain"></p>
+        <label
+          ><span id="stepLabel"></span> <input id="tick" type="number" min="1" max="10000"
+        /></label>
+        <h3 id="chTitle"></h3>
+        <div id="channels"></div>
+        <button id="newCh"></button>
+        <h3 id="checkTitle"></h3>
+        <p id="sign"></p>
+        <label id="pageLabel"
+          ><span id="pickPage"></span>
+          <select id="page"></select
+        ></label>
+        <div id="checks"></div>
+        <button id="newCheck"></button>
+        <div class="actions">
+          <button id="apply" class="dark"></button><span id="editError" role="alert"></span>
+        </div>
+      </section>
+      <div id="report">
+        <section id="metrics" aria-live="polite"></section>
+        <div class="grid">
+          <section>
+            <h2 id="outTitle"></h2>
+            <p id="step"></p>
+            <div id="outputs"></div>
+            <p id="advice"></p>
+            <button id="settings" class="dark"></button><button id="test"></button>
+          </section>
+          <section>
+            <div class="flex">
+              <h2 id="arrTitle"></h2>
+              <span id="units"></span>
+            </div>
+            <div id="legend"></div>
+            <div id="plot"></div>
+            <div id="detail" aria-live="polite"></div>
+          </section>
+        </div>
+        <section>
+          <h2 id="proofTitle"></h2>
+          <p id="proofHelp"></p>
+          <div id="proof"></div>
+        </section>
+      </div>
+      <section>
+        <h2 id="methodTitle"></h2>
+        <p id="method"></p>
+        <p id="limits"></p>
+      </section>
+    </main>
+    <footer class="wrap">FillAlign · <a href="./LICENSE" download>MIT</a></footer>
+    <script type="module" src="./app.mjs"></script>
+  </body>
+</html>

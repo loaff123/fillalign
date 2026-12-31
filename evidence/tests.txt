@@ -1,0 +1,38 @@
+✔ Theatre handover from JSON to settings and checks (5.211501ms)
+✔ Shure 100 foot example uses distance equation before display rounding (0.693211ms)
+✔ Single channel edits can violate a joint range (0.662524ms)
+✔ Audit rejects illegal settings, including holes (0.73987ms)
+✔ Unused channel is marked and appears in output sheet (0.909411ms)
+✔ Reverse every observation, preserving signed target (0.646271ms)
+✔ Integer overflow beyond 32 bits and maximum grid (0.395408ms)
+✔ Half a tick tie favours current, forcing a separate grid certificate (0.247488ms)
+✔ Locally consistent but globally impossible triangle (1.235526ms)
+✔ Two export tables are rectangular with translated names (1.06311ms)
+✔ CLI rejects invalid UTF8, unknown flags, malformed and oversized stdin (150.266424ms)
+✔ Invalid input · negative (0.396379ms)
+✔ Invalid input · zero (0.175681ms)
+✔ Invalid input · large (0.109342ms)
+✔ Invalid input · frac (0.12801ms)
+✔ Invalid input · extra (0.150925ms)
+✔ Invalid input · empty (0.143653ms)
+✔ Invalid input · missing (0.104876ms)
+✔ Invalid input · duplicate (0.127149ms)
+✔ Invalid input · formula (0.092537ms)
+✔ Invalid input · markup (0.08777ms)
+✔ Invalid input · wide (0.093328ms)
+✔ Invalid input · same (0.093849ms)
+✔ Invalid input · index (0.090184ms)
+✔ Invalid input · bounds (0.082172ms)
+✔ Invalid input · order (0.116443ms)
+✔ Invalid input · target (0.108341ms)
+✔ Invalid input · nan (0.143994ms)
+✔ Invalid input · units (0.12785ms)
+✔ Invalid input · oversize (0.119227ms)
+ℹ tests 30
+ℹ suites 0
+ℹ pass 30
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 226.709212

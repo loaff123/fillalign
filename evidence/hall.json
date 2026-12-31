@@ -1,0 +1,253 @@
+{
+  "input": {
+    "tick": 100,
+    "channels": [
+      {
+        "name": "Main",
+        "min": 0,
+        "max": 0,
+        "now": 0
+      },
+      {
+        "name": "Under balcony",
+        "min": 0,
+        "max": 500,
+        "now": 170
+      },
+      {
+        "name": "Rear",
+        "min": 0,
+        "max": 500,
+        "now": 300
+      },
+      {
+        "name": "Side fill",
+        "min": 0,
+        "max": 250,
+        "now": 101
+      }
+    ],
+    "checks": [
+      {
+        "name": "Row G",
+        "a": 0,
+        "b": 1,
+        "lo": -17800,
+        "hi": -17400,
+        "early": 0,
+        "late": 1000
+      },
+      {
+        "name": "Back aisle",
+        "a": 1,
+        "b": 2,
+        "lo": -12900,
+        "hi": -12500,
+        "early": 0,
+        "late": 1000
+      },
+      {
+        "name": "Rear centre",
+        "a": 0,
+        "b": 2,
+        "lo": -29400,
+        "hi": -28900,
+        "early": 0,
+        "late": 1000
+      },
+      {
+        "name": "Side aisle",
+        "a": 0,
+        "b": 3,
+        "lo": -9600,
+        "hi": -9400,
+        "early": 0,
+        "late": 1000
+      },
+      {
+        "name": "Row H",
+        "a": 3,
+        "b": 1,
+        "lo": -7700,
+        "hi": -7350,
+        "early": 0,
+        "late": 1000
+      },
+      {
+        "name": "Rear right",
+        "a": 3,
+        "b": 2,
+        "lo": -19800,
+        "hi": -19500,
+        "early": 0,
+        "late": 1000
+      }
+    ]
+  },
+  "breach": 300,
+  "move": 5,
+  "delays": [
+    0,
+    175,
+    301,
+    96
+  ],
+  "ranges": [
+    [
+      0,
+      0
+    ],
+    [
+      175,
+      176
+    ],
+    [
+      301,
+      302
+    ],
+    [
+      93,
+      102
+    ]
+  ],
+  "solo": [
+    [
+      0,
+      0
+    ],
+    [
+      175,
+      175
+    ],
+    [
+      301,
+      302
+    ],
+    [
+      96,
+      101
+    ]
+  ],
+  "linked": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "proof": {
+    "breach": [
+      {
+        "from": 2,
+        "to": 1,
+        "weight": -127,
+        "kind": "early",
+        "index": 1
+      },
+      {
+        "from": 1,
+        "to": 0,
+        "weight": -176,
+        "kind": "early",
+        "index": 0
+      },
+      {
+        "from": 0,
+        "to": 2,
+        "weight": 301,
+        "kind": "late",
+        "index": 2
+      }
+    ],
+    "move": [
+      {
+        "from": 4,
+        "to": 1,
+        "weight": 174,
+        "kind": "up",
+        "index": 1
+      },
+      {
+        "from": 1,
+        "to": 0,
+        "weight": -175,
+        "kind": "early",
+        "index": 0
+      },
+      {
+        "from": 0,
+        "to": 4,
+        "weight": 0,
+        "kind": "min",
+        "index": 0
+      }
+    ]
+  },
+  "rows": [
+    {
+      "lo": -300,
+      "hi": 100,
+      "breach": 300
+    },
+    {
+      "lo": -300,
+      "hi": 100,
+      "breach": 300
+    },
+    {
+      "lo": 700,
+      "hi": 1200,
+      "breach": 200
+    },
+    {
+      "lo": 0,
+      "hi": 200,
+      "breach": 0
+    },
+    {
+      "lo": 200,
+      "hi": 550,
+      "breach": 0
+    },
+    {
+      "lo": 700,
+      "hi": 1000,
+      "breach": 0
+    }
+  ],
+  "current": {
+    "breach": 800,
+    "move": 0,
+    "rows": [
+      {
+        "lo": -800,
+        "hi": -400,
+        "breach": 800
+      },
+      {
+        "lo": 100,
+        "hi": 500,
+        "breach": 0
+      },
+      {
+        "lo": 600,
+        "hi": 1100,
+        "breach": 100
+      },
+      {
+        "lo": 500,
+        "hi": 700,
+        "breach": 0
+      },
+      {
+        "lo": -800,
+        "hi": -450,
+        "breach": 800
+      },
+      {
+        "lo": 100,
+        "hi": 400,
+        "breach": 0
+      }
+    ]
+  }
+}

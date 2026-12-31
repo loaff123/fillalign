@@ -1,0 +1,28 @@
+{
+  "tick": 100,
+  "channels": [
+    {
+      "name": "Main",
+      "min": 0,
+      "max": 0,
+      "now": 0
+    },
+    {
+      "name": "Remote",
+      "min": 0,
+      "max": 1500,
+      "now": 900
+    }
+  ],
+  "checks": [
+    {
+      "name": "Balcony",
+      "a": 0,
+      "b": 1,
+      "lo": -88496,
+      "hi": -88496,
+      "early": 0,
+      "late": 0
+    }
+  ]
+}
