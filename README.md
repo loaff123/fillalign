@@ -1,5 +1,7 @@
 # FillAlign
 
+[Open FillAlign](https://loaff123.github.io/fillalign/) · [简体中文](#简体中文)
+
 One change to a balcony fill can improve the front rows and push the back aisle outside its timing window. FillAlign sets all outputs together on the processor’s delay grid. It works from ranges of measured arrival differences and shows the positions that still miss their targets.
 
 ## Try a sound check
